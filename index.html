@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UniQuest — University Admission Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="brand">UniQuest</div><div class="hero"><h1>Plan your admission aggregate.</h1><p>Choose a program, enter obtained and total SSC and HSSC marks, then find a safe test target or calculate your aggregate from your entry-test marks.</p></div></header>
+<main class="shell">
+  <div class="layout">
+    <section class="card" aria-labelledby="calc-title">
+      <h2 id="calc-title">Merit calculator</h2><p class="sub">Choose your exact program, then enter obtained and total marks for SSC and HSSC. The calculator converts them to percentages. Switch between planning a safe test target and calculating your aggregate.</p>
+      <label for="university">University</label><select id="university"></select>
+      <label for="department">Department</label><select id="department"><option value="computing">Computing</option><option value="engineering">Engineering</option><option value="management">Business &amp; Management</option></select>
+      <label for="program">Specific program you’re applying to</label><select id="program"><option value="">Choose a program</option></select><input id="custom-program" type="text" placeholder="Type your exact degree program" aria-label="Enter another degree program" hidden>
+      <div class="two"><div><label>School / SSC marks</label><div class="two"><input id="school" type="number" min="0" step="0.01" aria-label="SSC marks obtained" placeholder="Obtained marks"><input id="school-total" type="number" min="1" step="0.01" aria-label="SSC total marks" placeholder="Total marks"></div></div><div><label>College / HSSC marks</label><div class="two"><input id="college" type="number" min="0" step="0.01" aria-label="HSSC marks obtained" placeholder="Obtained marks"><input id="college-total" type="number" min="1" step="0.01" aria-label="HSSC total marks" placeholder="Total marks"></div></div></div>
+      <label for="calc-mode">What do you want to calculate?</label><select id="calc-mode"><option value="target">Safe entry-test percentage to aim for</option><option value="aggregate">My aggregate from my test result</option></select>
+      <div id="test-fields" hidden><label for="test-route">Entry test / score route</label><select id="test-route"></select><div id="test-score-wrap"><label>Entry test marks</label><div class="two"><input id="test-obtained" type="number" min="0" step="0.01" aria-label="Entry test marks obtained" placeholder="Obtained marks"><input id="test-total" type="number" min="1" step="0.01" aria-label="Entry test total marks" placeholder="Total marks"></div></div></div>
+      <div class="result" id="result" aria-live="polite"><span class="badge">Ready</span><p class="small">Choose a program and enter your obtained and total SSC/HSSC marks to get started.</p></div>
+      <div id="formula" class="formula" hidden></div>
+    </section>
+    <section class="card">
+      <h2>How the estimate works</h2><p class="sub">You choose department, university, and program, then enter SSC and HSSC.</p>
+      <p>The calculator supplies a program target from recent closing data or a clearly marked estimate. It can work backward to find a safe test percentage, or calculate your aggregate from NET, NAT, ECAT, ETEA, FAST’s test, or an accepted SAT route where available.</p>
+      <div class="callout"><strong>Some limits are university-specific:</strong> if an institution uses holistic review, publishes only a rank, or has no verifiable weighted formula, the site will explain that instead of inventing a precise test score.</div>
+      <p class="small">Target merits are planning estimates. Admission cutoffs can move by year, campus, program, and seat category.</p>
+    </section>
+  </div>
+  <div class="section-title"><div><h2>Top universities</h2><p>Open a university’s site by clicking its name, or expand its card to see accepted undergraduate tests and subjects.</p></div></div>
+  <section class="universities" id="universities"></section>
+</main>
+<footer>UniQuest is an independent university admission planning tool. Always confirm current eligibility, admission weights, test format, and campus-specific merit from the university before applying. Estimates should be reviewed each admission cycle.<div class="credits"><strong>Made by MH2R</strong><br>Mah Noor Mehmood — BSCS26011<br>Hashir bin Hassan — BSCS26031<br>Rayyan Javaid — BSCS26103<br>Ramshah Asif — BSCS26017</div></footer>
+<script src="script.js" defer></script>
+</body>
+</html>
+
