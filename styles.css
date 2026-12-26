@@ -128,3 +128,9 @@ header{background-image:linear-gradient(90deg,rgba(238,229,236,.88) 0%,rgba(238,
 
 .database-status{margin:14px auto 0;max-width:720px;text-align:center}
 
+
+.database-status{display:inline;margin:0 0 0 6px;padding:0;border:0;background:transparent;color:inherit;font-size:inherit}
+.database-status.database-connected{border:0;background:transparent;color:inherit}
+.database-status:not([hidden])::before{content:'· ';color:#9b87b8}
+.database-status[hidden]{display:none}
+
