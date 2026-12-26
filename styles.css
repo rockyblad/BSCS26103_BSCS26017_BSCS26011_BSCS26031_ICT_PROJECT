@@ -122,4 +122,5 @@ header{background-image:linear-gradient(90deg,rgba(238,229,236,.88) 0%,rgba(238,
 .hero{max-width:1120px}
 .hero p{max-width:660px}
 @media(max-width:760px){header{min-height:300px;background-position:54% center;background-image:linear-gradient(90deg,rgba(238,229,236,.88),rgba(238,229,236,.52)),url("dreamscape.svg")}}
+.database-status{padding:10px 14px;border:1px solid #e6d6aa;background:#fff8e5;color:#665673;border-radius:12px;font-size:13px}
 
