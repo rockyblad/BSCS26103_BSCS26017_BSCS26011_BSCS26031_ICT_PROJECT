@@ -125,3 +125,6 @@ header{background-image:linear-gradient(90deg,rgba(238,229,236,.88) 0%,rgba(238,
 .database-status{padding:10px 14px;border:1px solid #e6d6aa;background:#fff8e5;color:#665673;border-radius:12px;font-size:13px}
 .database-status.database-connected{border-color:#cfe0c8;background:#eef5ea;color:#49694b}
 
+
+.database-status{margin:14px auto 0;max-width:720px;text-align:center}
+
