@@ -134,3 +134,9 @@ header{background-image:linear-gradient(90deg,rgba(238,229,236,.88) 0%,rgba(238,
 .database-status:not([hidden])::before{content:'· ';color:#9b87b8}
 .database-status[hidden]{display:none}
 
+
+/* Keep the live database message as ordinary disclaimer text. */
+footer .database-status,footer .database-status.database-connected{display:inline;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:inherit;font:inherit;box-shadow:none}
+footer .database-status:not([hidden])::before{content:' '}
+footer .database-status[hidden]{display:none}
+

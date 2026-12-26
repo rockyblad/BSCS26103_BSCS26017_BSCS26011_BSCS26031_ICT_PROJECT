@@ -1,4 +1,4 @@
-const CACHE_NAME = 'uniquest-shell-v1';
+const CACHE_NAME = 'uniquest-shell-v2';
 const APP_FILES = [
   './',
   './index.html',
@@ -44,3 +44,4 @@ self.addEventListener('fetch', event => {
     }))
   );
 });
+
